@@ -121,7 +121,7 @@ Lees bij een nieuwe sessie eerst dit bestand, daarna `plan.md` (zodra die er is)
 ## Ronde 4 okt — VERVANGT eerdere regels waar ze botsen
 - Volgorde home: JAJA · Soiree · Purple Rain · Don Gelato · The Cat · Purple · Canajoy · Coffeeshop · Santani · Big Push (Santani + Big Push = onderste rij).
 - Productfoto's in de cases: product uitgeknipt, vierkant 2048 px, gecentreerd (langste zijde 70%), warm lichtgrijs vlak #F3F1EC + zachte warme slagschaduw. Script: scripts/product-achtergrond.py (gebruik `--proef <map>` om eerst te testen). Vervangt de studio-verloop-achtergronden. Niet voor modelfoto's, close-ups, campagnebeelden, pdf, websites, video's. Don Gelato 03-detail-white-2 (wit shirt met print) bewust origineel: uitknippen lukt niet wit-op-wit.
-- Cijfers onder de cases, vóór de marquee: 38+ Projects · 7+ Years of experience, in t-h1, tellen op bij in beeld komen (components/motion/CountUp.tsx). Haar wens — uitzondering op 'geen tellers'.
+- Cijfers onder de cases, vóór de marquee: 41+ Projects · 7+ Years of experience, in t-h1, tellen op bij in beeld komen (components/motion/CountUp.tsx). Haar wens — uitzondering op 'geen tellers'.
 - Video's (AutoVideo): starten ook in iPhone-energiebesparingsmodus bij de eerste tik (touchend/click, niet touchstart).
 - Gereedschap op haar Mac (zonder wachtwoord, map ~/.rink-tools): Node.js 24 (PATH via ~/.zprofile), Python 3.12 + rembg in ~/.rink-tools/imgenv (`U2NET_HOME=~/.rink-tools/u2net`). Lokale preview: .claude/launch.json → npm run dev.
 
@@ -135,7 +135,7 @@ Lees bij een nieuwe sessie eerst dit bestand, daarna `plan.md` (zodra die er is)
 ## Ronde header & onderkant (4 okt, nacht) — VERVANGT eerdere regels waar ze botsen
 - Menu (components/Nav.tsx): exact stijl en plek van de laadschermtekst (t-label 500, top 20 px, 'RINK Design'); verdwijnt bij omlaag scrollen, komt terug bij omhoog. LIVE.
 - Mobiel: viewport-fit=cover + themeColor ink op home + html-grond ink op home → video tot bovenin. Nog checken op haar iPhone.
-- About: kopje boven de cijfers (38+/7+), daarna marquee, dan semi-cv met ruime witruimte; duur met streepje achter de functie; geen jaartallen bij studies en stages; Languages weg; zin 'Brands made to be seen…' onderaan. LIVE.
+- About: kopje boven de cijfers (41+/7+), daarna marquee, dan semi-cv met ruime witruimte; duur met streepje achter de functie; geen jaartallen bij studies en stages; Languages weg; zin 'Brands made to be seen…' onderaan. LIVE.
 - Services: Brand Identity · Packaging · Product Development · Art Direction · Graphic Design · Digital Design · Web Design · Social Content. LIVE.
 - Onderkant (in de maak): opbouw 'Live' ZONDER lopende letterband; vloeibaar inkt-met-cobalt WebGL-vlak dat op muis/vinger reageert; cobalt 'Get in touch'-knop die openklapt met Mail · Bel · WhatsApp (LinkedIn los eronder); groene stip altijd 'Available for new projects' (nooit Offline); live Amsterdam-klok; Back to top. Moet 'booming' zijn.
 - Muis: zes voorstellen, géén tekst in de cursor nodig. Preview: claude.ai/artifact/EUAAXfsQ37XDdbys9s8M62
@@ -176,7 +176,7 @@ Lees bij een nieuwe sessie eerst dit bestand, daarna `plan.md` (zodra die er is)
 - Laadscherm: I-N-K vult NIET meer mee met de laadteller (die wacht op 88 → K haperde). Vulling = vervolg van de pen: start als het puntje van de R uitzwiept, één beweging tot en met de K (inkAt in r-pen.ts, ±1,25 s). Teller loopt nog mee met het laden.
 
 ## About-ronde 4 okt (avond) — VERVANGT eerdere About-regels (cijfers/marquee/Make it…/Background)
-- Volgorde: zin (woord voor woord, vaag → cobalt → zwart, sticky ~280vh) → foto links + Experience/Education rechts (compact, foto-hoogte = tot onderkant Education) → Services in 2 kolommen (regel voor regel uit masker) → Tools-iconenband (echte logo's in public/tools, heel langzaam; Magnific nog letter-tegel "Ma") → cijfers 38+/7+ (tellen blauw op, staan zwart, + cobalt). Witruimte boven en onder cijfers gelijk (128 px, mobiel 64 px).
+- Volgorde: zin (woord voor woord, vaag → cobalt → zwart, sticky ~280vh) → foto links + Experience/Education rechts (compact, foto-hoogte = tot onderkant Education) → Services in 2 kolommen (regel voor regel uit masker) → Tools-iconenband (echte logo's in public/tools, heel langzaam; Magnific nog letter-tegel "Ma") → cijfers 41+/7+ (tellen blauw op, staan zwart, + cobalt). Witruimte boven en onder cijfers gelijk (128 px, mobiel 64 px).
 - Zin: "I build brands and design to let people see, feel and hold on to. Made to stand out and built to last." Labels: About me / Experience / Education / Services / Tools / In numbers.
 - Experience: JaJa (Creative Director & Designer, 7 years) · Design by Rink (Digital, Packaging & Social, 3 years) · Code d’Azur (Internship, Marketing & Creative, 6 months) · Wessel de Groot (Internship, Assistant Photography & Design, 6 months). Education: AMFI (Fashion & Branding, 4 years) · Sint Lucas (Graphic Design & Photography, 4 years).
 - Services: Brand Identity, Packaging, Product Development, Art Direction, Graphic Design, Digital Design, Web Design, Social Content. Geen koppeling dienst ↔ rij (ze deed bijna alles overal). Geen verzonnen uitleg per dienst.
@@ -184,4 +184,4 @@ Lees bij een nieuwe sessie eerst dit bestand, daarna `plan.md` (zodra die er is)
 - Touch (geen hover): wat in het midden van het scherm staat licht op (components/MidFocus.tsx). Code: components/About.tsx, ScrollSentence, ServiceList, AboutPortrait; inhoud content/about.ts.
 - Tools-band (About): optie B — twee rijen, elk een eigen helft (boven Illustrator/Photoshop/InDesign/Figma/CapCut, onder Shopify/Claude/ChatGPT/Midjourney/Magnific), tegels even breed (clamp 240–400 px), ± 50 px/s. Nooit dezelfde tool boven elkaar.
 - Menu: WORK · ABOUT · CONTACT in hoofdletters. Footer: min-h-lvh + onderruimte env(safe-area-inset-bottom) (iPhone: ook met ingeklapte Safari-balk tot onder).
-- Cijfers (In numbers): 38+ op linkerkolom, 7+ op col 7 (gelijk met Experience/rechter projectkolom), t-display clamp(64px, 11vw, 200px).
+- Cijfers (In numbers): 41+ op linkerkolom, 7+ op col 7 (gelijk met Experience/rechter projectkolom), t-display clamp(64px, 11vw, 200px).

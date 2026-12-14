@@ -12,7 +12,7 @@ export const about = {
     { name: "AMFI", lines: ["Fashion & Branding", "4 years"] },
     { name: "Sint Lucas", lines: ["Graphic Design & Photography", "4 years"] },
   ],
-  numbers: [{ to: 38, label: "Projects" }, { to: 7, label: "Years of experience" }],
+  numbers: [{ to: 41, label: "Projects" }, { to: 7, label: "Years of experience" }],
   // Officiële logo's via Iconify (public/tools). Magnific heeft er nog geen: tijdelijke letter-tegel.
   tools: [
     { name: "Illustrator", logo: "/tools/illustrator.svg" }, { name: "Photoshop", logo: "/tools/photoshop.svg" },
